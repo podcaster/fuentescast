@@ -1,0 +1,29 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Intro"
+    },
+    {
+      "startTime": 1106,
+      "title": "Show logistics & rally announcements"
+    },
+    {
+      "startTime": 1124,
+      "title": "Fishback campus protest"
+    },
+    {
+      "startTime": 3729,
+      "title": "AI encryption crisis"
+    },
+    {
+      "startTime": 4488,
+      "title": "Superchats"
+    },
+    {
+      "startTime": 9345,
+      "title": "Closing remarks"
+    }
+  ]
+}
