@@ -1,0 +1,33 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Intro"
+    },
+    {
+      "startTime": 427,
+      "title": "Promotions"
+    },
+    {
+      "startTime": 652,
+      "title": "Main Story Intro"
+    },
+    {
+      "startTime": 1565,
+      "title": "Jensen Wong Story"
+    },
+    {
+      "startTime": 3959,
+      "title": "Superchats Begin"
+    },
+    {
+      "startTime": 4934,
+      "title": "Superchats Continue"
+    },
+    {
+      "startTime": 5165,
+      "title": "Closing Remarks"
+    }
+  ]
+}
