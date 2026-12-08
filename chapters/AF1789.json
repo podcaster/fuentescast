@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Intro"
+    },
+    {
+      "startTime": 265,
+      "title": "Subway Attack"
+    },
+    {
+      "startTime": 513,
+      "title": "Merch Promo"
+    },
+    {
+      "startTime": 657,
+      "title": "Netanyahu Clip"
+    },
+    {
+      "startTime": 905,
+      "title": "Rant Continuation"
+    },
+    {
+      "startTime": 1021,
+      "title": "Turning Point USA"
+    },
+    {
+      "startTime": 4621,
+      "title": "Israel Origins"
+    },
+    {
+      "startTime": 4727,
+      "title": "Super Chats"
+    },
+    {
+      "startTime": 7242,
+      "title": "News"
+    },
+    {
+      "startTime": 7297,
+      "title": "Closing"
+    }
+  ]
+}
