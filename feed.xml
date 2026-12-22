@@ -11,6 +11,50 @@
     <itunes:explicit>true</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Fuentes Rally III</title>
+      <guid isPermaLink="false">fuentes-rally-iii</guid>
+      <pubDate>Tue, 22 Dec 2026 23:25:19 GMT</pubDate>
+      <enclosure url="https://github.com/podcaster/fuentescast/releases/download/fuentes-rally-iii/fuentes-rally-iii.mp3" length="76242396" type="audio/mpeg"/>
+      <itunes:duration>1:19:25</itunes:duration>
+      <itunes:image href="https://github.com/podcaster/fuentescast/releases/download/fuentes-rally-iii/fuentes-rally-iii.png"/>
+      <podcast:chapters url="https://podcaster.github.io/fuentescast/chapters/fuentes-rally-iii.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Intro &amp; Groyper Announcement"/>
+        <psc:chapter start="00:04:02.000" title="Three Core Truths"/>
+        <psc:chapter start="00:15:53.000" title="Political Analysis &amp; Party Issues"/>
+        <psc:chapter start="00:30:14.000" title="Dark Horse &amp; Election Battle"/>
+        <psc:chapter start="00:37:21.000" title="2026 Midterms Loss &amp; Iran War"/>
+        <psc:chapter start="00:39:58.000" title="Democrats 2028 &amp; Future Outlook"/>
+        <psc:chapter start="01:00:00.000" title="Repetitive Filler Segment"/>
+        <psc:chapter start="01:06:26.000" title="Pizzeria Story"/>
+        <psc:chapter start="01:10:20.000" title="Truth, God, and Movement"/>
+        <psc:chapter start="01:13:04.000" title="Recruitment &amp; AI Talk"/>
+        <psc:chapter start="01:16:11.000" title="Take Over Plan &amp; Closing"/>
+        <psc:chapter start="01:16:58.000" title="Outro &amp; Final Remarks"/>
+      </psc:chapters>
+      <description><![CDATA[Original video: <a href="https://americafirst.plus/media/fuentes-rally-iii">https://americafirst.plus/media/fuentes-rally-iii</a><br/>
+Support the show: <a href="https://americafirst.plus">https://americafirst.plus</a><br/>
+Merch store: <a href="https://fuentes.store">https://fuentes.store</a><br/>
+<br/>
+<br/>
+Chapters:<br/>
+00:00:00 Intro &amp; Groyper Announcement<br/>
+00:04:02 Three Core Truths<br/>
+00:15:53 Political Analysis &amp; Party Issues<br/>
+00:30:14 Dark Horse &amp; Election Battle<br/>
+00:37:21 2026 Midterms Loss &amp; Iran War<br/>
+00:39:58 Democrats 2028 &amp; Future Outlook<br/>
+01:00:00 Repetitive Filler Segment<br/>
+01:06:26 Pizzeria Story<br/>
+01:10:20 Truth, God, and Movement<br/>
+01:13:04 Recruitment &amp; AI Talk<br/>
+01:16:11 Take Over Plan &amp; Closing<br/>
+01:16:58 Outro &amp; Final Remarks<br/>
+<br/>
+<br/>
+Chapters are automatically generated and may contain mistakes.]]></description>
+    </item>
+    <item>
       <title>ICE AGENT CHARGED??? Pretti-Killer CHARGED By QUEER Prosecutor - AF1794</title>
       <guid isPermaLink="false">ice-agent-charged-pretti-killer-charged-by-queer-prosecutor</guid>
       <pubDate>Wed, 16 Dec 2026 09:29:02 GMT</pubDate>
