@@ -1,0 +1,29 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Intro & Promo"
+    },
+    {
+      "startTime": 298,
+      "title": "Featured Story"
+    },
+    {
+      "startTime": 1867,
+      "title": "Future Outlook & Candidates"
+    },
+    {
+      "startTime": 3184,
+      "title": "McEntee Speech"
+    },
+    {
+      "startTime": 4867,
+      "title": "Superchats"
+    },
+    {
+      "startTime": 10955,
+      "title": "Closing"
+    }
+  ]
+}
