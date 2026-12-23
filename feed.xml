@@ -11,6 +11,38 @@
     <itunes:explicit>true</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>TOTAL VICTORY: Groypers ROUT Vance, DARK HORSE RISES - AF1795</title>
+      <guid isPermaLink="false">total-victory-groypers-rout-vance-dark-horse-rises</guid>
+      <pubDate>Wed, 23 Dec 2026 09:35:55 GMT</pubDate>
+      <enclosure url="https://github.com/podcaster/fuentescast/releases/download/AF1795/AF1795.mp3" length="178732735" type="audio/mpeg"/>
+      <itunes:duration>3:06:11</itunes:duration>
+      <itunes:image href="https://github.com/podcaster/fuentescast/releases/download/AF1795/AF1795.png"/>
+      <podcast:chapters url="https://podcaster.github.io/fuentescast/chapters/AF1795.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Intro &amp; Promo"/>
+        <psc:chapter start="00:04:58.000" title="Featured Story"/>
+        <psc:chapter start="00:31:07.000" title="Future Outlook &amp; Candidates"/>
+        <psc:chapter start="00:53:04.000" title="McEntee Speech"/>
+        <psc:chapter start="01:21:07.000" title="Superchats"/>
+        <psc:chapter start="03:02:35.000" title="Closing"/>
+      </psc:chapters>
+      <description><![CDATA[Original livestream: <a href="https://rumble.com/v7kdlk6-america-first-ep.-1795.html">https://rumble.com/v7kdlk6-america-first-ep.-1795.html</a><br/>
+Support the show: <a href="https://americafirst.plus">https://americafirst.plus</a><br/>
+Merch store: <a href="https://fuentes.store">https://fuentes.store</a><br/>
+<br/>
+<br/>
+Chapters:<br/>
+00:00:00 Intro &amp; Promo<br/>
+00:04:58 Featured Story<br/>
+00:31:07 Future Outlook &amp; Candidates<br/>
+00:53:04 McEntee Speech<br/>
+01:21:07 Superchats<br/>
+03:02:35 Closing<br/>
+<br/>
+<br/>
+Chapters are automatically generated and may contain mistakes.]]></description>
+    </item>
+    <item>
       <title>Fuentes Rally III</title>
       <guid isPermaLink="false">fuentes-rally-iii</guid>
       <pubDate>Tue, 22 Dec 2026 23:25:19 GMT</pubDate>
