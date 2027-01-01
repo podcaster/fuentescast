@@ -11,6 +11,46 @@
     <itunes:explicit>true</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>BEST OF NICK FUENTES - 2026 EDITION</title>
+      <guid isPermaLink="false">best-of-nick-fuentes-2026-edition</guid>
+      <pubDate>Fri, 01 Jan 2027 21:55:47 GMT</pubDate>
+      <enclosure url="https://github.com/podcaster/fuentescast/releases/download/best-of-nick-fuentes-2026-edition/best-of-nick-fuentes-2026-edition.mp3" length="352864426" type="audio/mpeg"/>
+      <itunes:duration>6:07:34</itunes:duration>
+      <itunes:image href="https://github.com/podcaster/fuentescast/releases/download/best-of-nick-fuentes-2026-edition/best-of-nick-fuentes-2026-edition.png"/>
+      <podcast:chapters url="https://podcaster.github.io/fuentescast/chapters/best-of-nick-fuentes-2026-edition.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Intro: Year of Refinement"/>
+        <psc:chapter start="00:03:00.000" title="Club Incident in Miami"/>
+        <psc:chapter start="00:06:06.000" title="Anti‑Semitism and Jewish Elite"/>
+        <psc:chapter start="00:11:00.000" title="Personal Relationship Monologue"/>
+        <psc:chapter start="00:12:05.000" title="Superchat Segment Begins"/>
+        <psc:chapter start="00:14:00.000" title="America First Political Commentary"/>
+        <psc:chapter start="00:19:00.000" title="Immigration and Refugee Discussion"/>
+        <psc:chapter start="00:55:00.000" title="Weight Loss Personal Story"/>
+        <psc:chapter start="00:58:40.000" title="Body Choice Legal Incident"/>
+        <psc:chapter start="01:58:41.000" title="Show Recap and Closing"/>
+      </psc:chapters>
+      <description><![CDATA[Original video: <a href="https://americafirst.plus/media/best-of-nick-fuentes-2026-edition">https://americafirst.plus/media/best-of-nick-fuentes-2026-edition</a><br/>
+Support the show: <a href="https://americafirst.plus">https://americafirst.plus</a><br/>
+Merch store: <a href="https://fuentes.store">https://fuentes.store</a><br/>
+<br/>
+<br/>
+Chapters:<br/>
+00:00:00 Intro: Year of Refinement<br/>
+00:03:00 Club Incident in Miami<br/>
+00:06:06 Anti‑Semitism and Jewish Elite<br/>
+00:11:00 Personal Relationship Monologue<br/>
+00:12:05 Superchat Segment Begins<br/>
+00:14:00 America First Political Commentary<br/>
+00:19:00 Immigration and Refugee Discussion<br/>
+00:55:00 Weight Loss Personal Story<br/>
+00:58:40 Body Choice Legal Incident<br/>
+01:58:41 Show Recap and Closing<br/>
+<br/>
+<br/>
+Chapters are automatically generated and may contain mistakes.]]></description>
+    </item>
+    <item>
       <title>TOTAL VICTORY: Groypers ROUT Vance, DARK HORSE RISES - AF1795</title>
       <guid isPermaLink="false">total-victory-groypers-rout-vance-dark-horse-rises</guid>
       <pubDate>Wed, 23 Dec 2026 09:35:55 GMT</pubDate>
